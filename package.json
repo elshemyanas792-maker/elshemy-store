@@ -1,0 +1,13 @@
+{
+  "name": "elshemy-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Shopify COD WhatsApp notification bot for Elshemy store",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "express": "^4.18.2"
+  }
+}
